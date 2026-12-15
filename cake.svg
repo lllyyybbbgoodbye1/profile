@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 접시 -->
+  <ellipse cx="100" cy="172" rx="88" ry="14" fill="#e8e1ef"/>
+  <!-- 케이크 시트 -->
+  <rect x="34" y="104" width="132" height="62" rx="10" fill="#f6d7a7"/>
+  <!-- 생크림 층 -->
+  <path d="M34 104 Q44 88 54 104 Q64 88 74 104 Q84 88 94 104 Q104 88 114 104 Q124 88 134 104 Q144 88 166 104 Z" fill="#fffaf5"/>
+  <!-- 윗면 생크림 -->
+  <rect x="34" y="92" width="132" height="14" rx="6" fill="#fffaf5"/>
+  <!-- 딸기 -->
+  <circle cx="58" cy="82" r="13" fill="#f7748a"/>
+  <circle cx="100" cy="78" r="14" fill="#f7748a"/>
+  <circle cx="142" cy="82" r="13" fill="#f7748a"/>
+  <!-- 딸기 꼭지 -->
+  <path d="M52 70 L58 76 L64 70 Z" fill="#6fbf8e"/>
+  <path d="M94 64 L100 70 L106 64 Z" fill="#6fbf8e"/>
+  <path d="M136 70 L142 76 L148 70 Z" fill="#6fbf8e"/>
+  <!-- 촛불 -->
+  <rect x="98" y="52" width="4" height="16" fill="#c9b8e8"/>
+  <path d="M100 40 Q106 48 100 52 Q94 48 100 40 Z" fill="#ffb347"/>
+</svg>
